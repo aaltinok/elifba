@@ -1884,7 +1884,7 @@ st.markdown("---")
 st.markdown(
     """<div style="text-align: center; color: #444466; padding: 20px; border-top: 1px solid rgba(0,212,255,0.05); margin-top: 20px;">
     🤖 <b>Algoritmik Kur'an İşletim Sistemi v2.0</b><br>
-    <span style="font-size: 12px;">Karanlık Bilimsel Tema | Senior Developer Edition | 2024</span><br>
+    <span style="font-size: 12px;">Ahmet ALTINOK tarafından geliştirilmektedir. | Haziran 2026</span><br>
     <span style="font-size: 11px; color: #333355;">Resmi müfredat ve ses desteği için Diyanet portalları referans alınmalıdır.</span>
     </div>""",
     unsafe_allow_html=True,
