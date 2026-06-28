@@ -20,4 +20,4 @@ Kur'an-ı Kerim öğrenimini algoritmik ve görsel bir yaklaşımla sunan intera
 pip install -r requirements.txt
 
 # Uygulamayı çalıştırın
-streamlit run app.py
+streamlit run elifba.py
